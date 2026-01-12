@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VisualHomingClient</string>
+    <string name="checking_connection">Checking DJI device connection...</string>
+    <string name="open">Open</string>
+</resources>
